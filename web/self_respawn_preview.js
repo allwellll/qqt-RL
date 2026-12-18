@@ -21,7 +21,9 @@
       });
     }
     function select(player, preferExisting = true) {
-      const positions = sim.killMode ? sim.killRespawnPos : sim.bunSpawnPos;
+      // Courier training keeps the original spawn even when a blast covers it.
+      if (!sim.killMode) return sim.bunSpawnPos[player];
+      const positions = sim.killRespawnPos;
       const previous = positions[player];
       const cell = previous ? Math.floor(previous[0]) * 15 + Math.floor(previous[1]) : -1;
       const cells = safeCells(player);

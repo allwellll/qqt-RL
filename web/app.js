@@ -580,6 +580,9 @@
     }
     if ([...QQTControls.MOVEMENT_KEYS, ...QQTControls.ITEM_KEYS, ...QQTControls.ITEM_SLOT_KEYS,
       ...QQTControls.BOMB_KEYS].includes(event.code)) event.preventDefault();
+    // One press per item. A depleted stack may shift another item into this slot.
+    const itemKey = QQTControls.ITEM_KEYS.includes(event.code) || QQTControls.ITEM_SLOT_KEYS.includes(event.code);
+    if (itemKey && (event.repeat || held.has(event.code))) return;
     held.add(event.code);
     // 同一 tick 内多次按键只保留第一次的位置。
     if (QQTControls.BOMB_KEYS.includes(event.code) && bombCell < 0) bombCell = humanCell();
