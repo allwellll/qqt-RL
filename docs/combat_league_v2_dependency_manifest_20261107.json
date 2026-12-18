@@ -2922,7 +2922,7 @@
       "dependencies": []
     },
     "web/app.js": {
-      "sha256": "a66db0efb8af62f9e70ae2d87a702ddbc4d7c49ecb561adbdc6328d4201bc921",
+      "sha256": "a03b93ce608114369e8e10cbfdb7b8011d614dd9ce3a09e838bb6ec5a2a530ce",
       "dependencies": []
     },
     "web/assets/maps/levels.json": {
