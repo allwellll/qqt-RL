@@ -38,6 +38,11 @@
       "greedy": false,
       "temperature": 0.3,
       "seed": 5329236
+    },
+    "dcu-courier-r065-b08": {
+      "greedy": false,
+      "temperature": 0.3,
+      "seed": 5329236
     }
   },
   "mode_defaults": {

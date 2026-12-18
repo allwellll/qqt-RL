@@ -38,6 +38,85 @@
       "description": "2026-11-22 联合运包训练 u168；来自已发布运包对拼录像的运包方。网页固定 mode=0 的 FP32 导出，作为当前运包默认；旧 SP/u587 仍可选。"
     },
     {
+      "id": "dcu-courier-r065-b08",
+      "display_name": "双运对战 · R065 B08",
+      "menu_label": "双运对战 · R065 B08（试用）",
+      "cycle": 65,
+      "candidate": "Courier R065 B08 step 187867136",
+      "strategy": "raw",
+      "source_sha256": "a9a62be84b2565aa7f74ac04ca563832cec790ab36683360dae427e020f5fdf1",
+      "full_source_sha256": "a9a62be84b2565aa7f74ac04ca563832cec790ab36683360dae427e020f5fdf1",
+      "rule_version": "bun-native-v3-items",
+      "inference": {
+        "greedy": false,
+        "temperature": 0.3,
+        "seed": 5329236
+      },
+      "file": "dcu-courier-r065-b08-de349d2ef48b0cd2636b9104ef4441041bc43ac42beec66ba5bb0eefad1b928d.json",
+      "sha256": "de349d2ef48b0cd2636b9104ef4441041bc43ac42beec66ba5bb0eefad1b928d",
+      "bytes": 40340650,
+      "url": "https://github.com/allwellll/qqt-RL/releases/download/dcu-courier-r065-b08-20261218/dcu-courier-r065-b08-de349d2ef48b0cd2636b9104ef4441041bc43ac42beec66ba5bb0eefad1b928d.json",
+      "onnx": {
+        "file": "dcu-courier-r065-b08-5280efef3ed7027ba703bfd0be085a7a4a6e66f401d3806308d0d4b8e3a1b6bc.onnx",
+        "sha256": "5280efef3ed7027ba703bfd0be085a7a4a6e66f401d3806308d0d4b8e3a1b6bc",
+        "bytes": 30276774,
+        "url": "https://github.com/allwellll/qqt-RL/releases/download/dcu-courier-r065-b08-20261218/dcu-courier-r065-b08-5280efef3ed7027ba703bfd0be085a7a4a6e66f401d3806308d0d4b8e3a1b6bc.onnx",
+        "meta": {
+          "name": "dcu-courier-r065-b08",
+          "display_name": "双运对战 · R065 B08",
+          "rule": "bun",
+          "rule_version": "bun-native-v3-items",
+          "qqt_map_id": 806,
+          "arch": "transformer",
+          "move_actions": 5,
+          "ability_actions": 3,
+          "ability_encoding": [
+            "none",
+            "bomb",
+            "use_item"
+          ],
+          "value_min": -20,
+          "value_max": 20,
+          "obs_shape": [
+            25,
+            13,
+            15
+          ],
+          "state_dim": 37,
+          "n_players": 2,
+          "embed": 392,
+          "patch": 3,
+          "depth": 4,
+          "r3_input_encoding": "r3-items-route-chain-visible-v1",
+          "checkpoint_sha256": "a9a62be84b2565aa7f74ac04ca563832cec790ab36683360dae427e020f5fdf1",
+          "source_global_dim": 38,
+          "fixed_mode": 0,
+          "projection": "drop final mode input row only",
+          "onnx_sha256": "5280efef3ed7027ba703bfd0be085a7a4a6e66f401d3806308d0d4b8e3a1b6bc",
+          "r4_mode": 0,
+          "r4_full_checkpoint_sha256": "a9a62be84b2565aa7f74ac04ca563832cec790ab36683360dae427e020f5fdf1",
+          "r4_full_input_abi": "obs25-global38",
+          "r4_export": "exact constant-mode0 derivative, existing R3 global37 ABI"
+        },
+        "reference_zero": {
+          "move": [
+            3.4047181606292725,
+            2.710714817047119,
+            3.7775497436523438,
+            1.192807674407959,
+            2.5308775901794434
+          ],
+          "bomb": [
+            2.198178291320801,
+            0.5699069499969482,
+            1.348108172416687
+          ],
+          "value": 1.9008657932281494
+        }
+      },
+      "description": "双运对战 R065 第 8 次更新，地图 806，固定 mode=0。试用版。"
+    },
+    {
       "id": "items-l2-sp-u023302-tau03",
       "display_name": "SP · 少自死/猎手强/偶停（运包默认）",
       "cycle": 23302,
