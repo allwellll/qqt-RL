@@ -21,6 +21,7 @@ assert(sim.crate.reduce((n, x) => n + x, 0) >= 8, 'death releases eight recovery
 assert.notEqual(sim.centerCell(0).join(','), deathCell, 'respawn is a deterministic safe random cell');
 const html = fs.readFileSync(`${__dirname}/index.html`, 'utf8');
 assert.match(html, /id="game-mode"/);
-assert.match(html, /value="kill" selected>纯击杀/);
+assert.match(html, /value="kill">纯击杀/);
+assert.match(html, /value="carry" selected>正常运包/);
 assert.match(fs.readFileSync(`${__dirname}/app.js`, 'utf8'), /opponentSelect\.value = `\$\{MODEL_PREFIX\}\$\{modeDefaultModelId\(\)\}`/);
 console.log('kill mode: clear-map, model-default UI, 3s safe respawn, 1s protection, 8 drops PASS');
